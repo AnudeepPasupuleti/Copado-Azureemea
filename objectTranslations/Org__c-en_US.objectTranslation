@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Org</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Orgs</value>
+    </caseValues>
+    <fields>
+        <label><!-- Access Token --></label>
+        <name>Access_Token__c</name>
+    </fields>
+    <fields>
+        <label><!-- Action Type --></label>
+        <name>Action_Type__c</name>
+    </fields>
+    <fields>
+        <label><!-- Async Test Job Id --></label>
+        <name>Async_Test_Job_Id__c</name>
+    </fields>
+    <fields>
+        <label><!-- Audit Log Data Sync --></label>
+        <name>Audit_Log_Data_Sync__c</name>
+    </fields>
+    <fields>
+        <help><!-- This holds the last number of audit records for UI display --></help>
+        <label><!-- Audit Log Last Number --></label>
+        <name>Audit_Log_Last_Number__c</name>
+    </fields>
+    <fields>
+        <label><!-- Audit Log Last Sync Date --></label>
+        <name>Audit_Log_Last_Sync_Date__c</name>
+    </fields>
+    <fields>
+        <help><!-- DateTime at which Audit Log Data sync --></help>
+        <label><!-- Audit Log Next Sync Date --></label>
+        <name>Audit_Log_Next_Sync_Date__c</name>
+    </fields>
+    <fields>
+        <help><!-- Checkbox will be enabled till the sync is in progress --></help>
+        <label><!-- Audit Log Syncing --></label>
+        <name>Audit_Log_Syncing__c</name>
+    </fields>
+    <fields>
+        <help><!-- If Authentication is failed, the fail reason will be displayed here. --></help>
+        <label><!-- Authentication Failure Reason --></label>
+        <name>Authentication_Failure_Reason__c</name>
+    </fields>
+    <fields>
+        <label><!-- ClassesCompleted --></label>
+        <name>ClassesCompleted__c</name>
+    </fields>
+    <fields>
+        <label><!-- Completed On --></label>
+        <name>Completed_On__c</name>
+    </fields>
+    <fields>
+        <label><!-- Connected App Key --></label>
+        <name>Connected_App_Key__c</name>
+    </fields>
+    <fields>
+        <label><!-- Connected App Secret --></label>
+        <name>Connected_App_Secret__c</name>
+    </fields>
+    <fields>
+        <label><!-- Current Time --></label>
+        <name>Current_Time__c</name>
+    </fields>
+    <fields>
+        <label><!-- Desired Timezone --></label>
+        <name>Desired_Timezone__c</name>
+        <picklistValues>
+            <masterLabel>Africa/Johannesburg</masterLabel>
+            <translation><!-- Africa/Johannesburg --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>America/Chicago</masterLabel>
+            <translation><!-- America/Chicago --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>America/Los_Angeles</masterLabel>
+            <translation><!-- America/Los_Angeles --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>America/Mexico_City</masterLabel>
+            <translation><!-- America/Mexico_City --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>America/New_York</masterLabel>
+            <translation><!-- America/New_York --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>America/Phoenix</masterLabel>
+            <translation><!-- America/Phoenix --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Bahrain</masterLabel>
+            <translation><!-- Asia/Bahrain --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Dubai</masterLabel>
+            <translation><!-- Asia/Dubai --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Hong_Kong</masterLabel>
+            <translation><!-- Asia/Hong_Kong --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Karachi</masterLabel>
+            <translation><!-- Asia/Karachi --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Kolkata</masterLabel>
+            <translation><!-- Asia/Kolkata --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Shanghai</masterLabel>
+            <translation><!-- Asia/Shanghai --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Singapore</masterLabel>
+            <translation><!-- Asia/Singapore --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Asia/Tokyo</masterLabel>
+            <translation><!-- Asia/Tokyo --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Australia/Melbourne</masterLabel>
+            <translation><!-- Australia/Melbourne --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Australia/Sydney</masterLabel>
+            <translation><!-- Australia/Sydney --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Europe/Amsterdam</masterLabel>
+            <translation><!-- Europe/Amsterdam --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Europe/London</masterLabel>
+            <translation><!-- Europe/London --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Europe/Moscow</masterLabel>
+            <translation><!-- Europe/Moscow --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Europe/Prague</masterLabel>
+            <translation><!-- Europe/Prague --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Europe/Stockholm</masterLabel>
+            <translation><!-- Europe/Stockholm --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Europe/Vatican</masterLabel>
+            <translation><!-- Europe/Vatican --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Domain URL --></label>
+        <name>Domain_URL__c</name>
+    </fields>
+    <fields>
+        <label><!-- Email Id(s) --></label>
+        <name>Email_Id_s__c</name>
+    </fields>
+    <fields>
+        <label><!-- FetchApexTest --></label>
+        <name>FetchApexTest__c</name>
+    </fields>
+    <fields>
+        <help><!-- Used for Test class to avoid recurring flow --></help>
+        <label><!-- IsTestRunning --></label>
+        <name>IsTestRunning__c</name>
+    </fields>
+    <fields>
+        <label><!-- Is Org ReAuthenticated --></label>
+        <name>Is_Org_ReAuthenticated__c</name>
+    </fields>
+    <fields>
+        <label><!-- Last Refresh Request By --></label>
+        <name>Last_Refresh_By__c</name>
+        <relationshipLabel><!-- Orgs --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Last Refresh Status --></label>
+        <name>Last_Refresh_Status__c</name>
+    </fields>
+    <fields>
+        <label><!-- Last Refresh Request Date --></label>
+        <name>Last_Refresh__c</name>
+    </fields>
+    <fields>
+        <help><!-- To check last time the callout hit to Target Org to get Status --></help>
+        <label><!-- Last Run --></label>
+        <name>Last_Run__c</name>
+    </fields>
+    <fields>
+        <label><!-- License Type --></label>
+        <name>License_Type__c</name>
+    </fields>
+    <fields>
+        <label><!-- MethodsFailed --></label>
+        <name>MethodsFailed__c</name>
+    </fields>
+    <fields>
+        <label><!-- MethodsSuccess --></label>
+        <name>MethodsSuccess__c</name>
+    </fields>
+    <fields>
+        <label><!-- Next Refresh Available --></label>
+        <name>Next_Refresh_Available__c</name>
+    </fields>
+    <fields>
+        <help><!-- The time that callout will happen to get the Status from Target Org --></help>
+        <label><!-- Next Run --></label>
+        <name>Next_Run__c</name>
+    </fields>
+    <fields>
+        <label><!-- Next Schedule Based on TimeZone --></label>
+        <name>Next_Schedule_Based_on_TimeZone__c</name>
+    </fields>
+    <fields>
+        <label><!-- Next Schedule On --></label>
+        <name>Next_Schedule_On__c</name>
+    </fields>
+    <fields>
+        <label><!-- Org Id --></label>
+        <name>Org_Id__c</name>
+    </fields>
+    <fields>
+        <label><!-- Org Type --></label>
+        <name>Org_Type__c</name>
+        <picklistValues>
+            <masterLabel>Production</masterLabel>
+            <translation><!-- Production --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Sandbox</masterLabel>
+            <translation><!-- Sandbox --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Org --></label>
+        <name>Org__c</name>
+        <relationshipLabel><!-- Orgs (Org) --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Overall Code Coverage --></label>
+        <name>Overall_Code_Coverage__c</name>
+    </fields>
+    <fields>
+        <label><!-- Password --></label>
+        <name>Password__c</name>
+    </fields>
+    <fields>
+        <label><!-- Production Org --></label>
+        <name>Production_Org__c</name>
+        <relationshipLabel><!-- Orgs --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Refresh Token --></label>
+        <name>Refresh_Token__c</name>
+    </fields>
+    <fields>
+        <label><!-- Sandbox Info Id --></label>
+        <name>Sandbox_Info_Id__c</name>
+    </fields>
+    <fields>
+        <label><!-- Sandbox Last Login --></label>
+        <name>Sandbox_Last_Login__c</name>
+    </fields>
+    <fields>
+        <label><!-- Scheduled Time --></label>
+        <name>Scheduled_Time__c</name>
+    </fields>
+    <fields>
+        <label><!-- Security Token --></label>
+        <name>Security_Token__c</name>
+    </fields>
+    <fields>
+        <label><!-- Status Check Frequency --></label>
+        <name>Status_Check_Frequency__c</name>
+    </fields>
+    <fields>
+        <label><!-- Status --></label>
+        <name>Status__c</name>
+        <picklistValues>
+            <masterLabel>Completed</masterLabel>
+            <translation><!-- Completed --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>In Progress</masterLabel>
+            <translation><!-- In Progress --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- TestTime --></label>
+        <name>TestTime__c</name>
+    </fields>
+    <fields>
+        <label><!-- Test Data Capture --></label>
+        <name>Test_Data_Capture__c</name>
+    </fields>
+    <fields>
+        <label><!-- Test Run Type --></label>
+        <name>Test_Run_Type__c</name>
+        <picklistValues>
+            <masterLabel>Run All Tests</masterLabel>
+            <translation><!-- Run All Tests --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Run Local Tests</masterLabel>
+            <translation><!-- Run Local Tests --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Username --></label>
+        <name>Username__c</name>
+    </fields>
+    <recordTypes>
+        <label><!-- Production --></label>
+        <name>Production</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Sandbox --></label>
+        <name>Sandbox</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Org Name Should Not be more than 10 Characters. --></errorMessage>
+        <name>Name_Charecters_Should_be_Less_Than_10</name>
+    </validationRules>
+</CustomObjectTranslation>

@@ -4,31 +4,31 @@
     <standardValue>
         <fullName>Not Started</fullName>
         <default>true</default>
-        <label>Nicht begonnen</label>
+        <label>Not Started</label>
         <closed>false</closed>
     </standardValue>
     <standardValue>
         <fullName>In Progress</fullName>
         <default>false</default>
-        <label>Läuft</label>
+        <label>In Progress</label>
         <closed>false</closed>
     </standardValue>
     <standardValue>
         <fullName>Completed</fullName>
         <default>false</default>
-        <label>Abgeschlossen</label>
+        <label>Completed</label>
         <closed>true</closed>
     </standardValue>
     <standardValue>
         <fullName>Waiting on someone else</fullName>
         <default>false</default>
-        <label>Wartet auf andere Person</label>
+        <label>Waiting on someone else</label>
         <closed>false</closed>
     </standardValue>
     <standardValue>
         <fullName>Deferred</fullName>
         <default>false</default>
-        <label>Verschoben</label>
+        <label>Deferred</label>
         <closed>false</closed>
     </standardValue>
 </StandardValueSet>
