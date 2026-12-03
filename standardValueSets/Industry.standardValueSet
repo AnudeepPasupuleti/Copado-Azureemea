@@ -4,37 +4,37 @@
     <standardValue>
         <fullName>Agriculture</fullName>
         <default>false</default>
-        <label>Landwirtschaft</label>
+        <label>Agriculture</label>
     </standardValue>
     <standardValue>
         <fullName>Apparel</fullName>
         <default>false</default>
-        <label>Bekleidung</label>
+        <label>Apparel</label>
     </standardValue>
     <standardValue>
         <fullName>Banking</fullName>
         <default>false</default>
-        <label>Bankwesen</label>
+        <label>Banking</label>
     </standardValue>
     <standardValue>
         <fullName>Biotechnology</fullName>
         <default>false</default>
-        <label>Biotechnologie</label>
+        <label>Biotechnology</label>
     </standardValue>
     <standardValue>
         <fullName>Chemicals</fullName>
         <default>false</default>
-        <label>Chemie</label>
+        <label>Chemicals</label>
     </standardValue>
     <standardValue>
         <fullName>Communications</fullName>
         <default>false</default>
-        <label>Kommunikation</label>
+        <label>Communications</label>
     </standardValue>
     <standardValue>
         <fullName>Construction</fullName>
         <default>false</default>
-        <label>Bauwesen</label>
+        <label>Construction</label>
     </standardValue>
     <standardValue>
         <fullName>Consulting</fullName>
@@ -44,121 +44,121 @@
     <standardValue>
         <fullName>Education</fullName>
         <default>false</default>
-        <label>Bildungswesen</label>
+        <label>Education</label>
     </standardValue>
     <standardValue>
         <fullName>Electronics</fullName>
         <default>false</default>
-        <label>Elektronik</label>
+        <label>Electronics</label>
     </standardValue>
     <standardValue>
         <fullName>Energy</fullName>
         <default>false</default>
-        <label>Energie</label>
+        <label>Energy</label>
     </standardValue>
     <standardValue>
         <fullName>Engineering</fullName>
         <default>false</default>
-        <label>Ingenieurwesen</label>
+        <label>Engineering</label>
     </standardValue>
     <standardValue>
         <fullName>Entertainment</fullName>
         <default>false</default>
-        <label>Unterhaltung</label>
+        <label>Entertainment</label>
     </standardValue>
     <standardValue>
         <fullName>Environmental</fullName>
         <default>false</default>
-        <label>Umwelt</label>
+        <label>Environmental</label>
     </standardValue>
     <standardValue>
         <fullName>Finance</fullName>
         <default>false</default>
-        <label>Finanzen</label>
+        <label>Finance</label>
     </standardValue>
     <standardValue>
         <fullName>Food &amp; Beverage</fullName>
         <default>false</default>
-        <label>Nahrungsmittel &amp; Getränke</label>
+        <label>Food &amp; Beverage</label>
     </standardValue>
     <standardValue>
         <fullName>Government</fullName>
         <default>false</default>
-        <label>Behörden</label>
+        <label>Government</label>
     </standardValue>
     <standardValue>
         <fullName>Healthcare</fullName>
         <default>false</default>
-        <label>Gesundheitswesen</label>
+        <label>Healthcare</label>
     </standardValue>
     <standardValue>
         <fullName>Hospitality</fullName>
         <default>false</default>
-        <label>Gastronomie</label>
+        <label>Hospitality</label>
     </standardValue>
     <standardValue>
         <fullName>Insurance</fullName>
         <default>false</default>
-        <label>Versicherungswesen</label>
+        <label>Insurance</label>
     </standardValue>
     <standardValue>
         <fullName>Machinery</fullName>
         <default>false</default>
-        <label>Maschinenbau</label>
+        <label>Machinery</label>
     </standardValue>
     <standardValue>
         <fullName>Manufacturing</fullName>
         <default>false</default>
-        <label>Fertigung</label>
+        <label>Manufacturing</label>
     </standardValue>
     <standardValue>
         <fullName>Media</fullName>
         <default>false</default>
-        <label>Medien</label>
+        <label>Media</label>
     </standardValue>
     <standardValue>
         <fullName>Not For Profit</fullName>
         <default>false</default>
-        <label>Gemeinnützig</label>
-    </standardValue>
-    <standardValue>
-        <fullName>Other</fullName>
-        <default>false</default>
-        <label>Andere</label>
+        <label>Not For Profit</label>
     </standardValue>
     <standardValue>
         <fullName>Recreation</fullName>
         <default>false</default>
-        <label>Freizeit</label>
+        <label>Recreation</label>
     </standardValue>
     <standardValue>
         <fullName>Retail</fullName>
         <default>false</default>
-        <label>Handel</label>
+        <label>Retail</label>
     </standardValue>
     <standardValue>
         <fullName>Shipping</fullName>
         <default>false</default>
-        <label>Spedition</label>
+        <label>Shipping</label>
     </standardValue>
     <standardValue>
         <fullName>Technology</fullName>
         <default>false</default>
-        <label>Technologie</label>
+        <label>Technology</label>
     </standardValue>
     <standardValue>
         <fullName>Telecommunications</fullName>
         <default>false</default>
-        <label>Telekommunikation</label>
+        <label>Telecommunications</label>
     </standardValue>
     <standardValue>
         <fullName>Transportation</fullName>
         <default>false</default>
-        <label>Transportwesen</label>
+        <label>Transportation</label>
     </standardValue>
     <standardValue>
         <fullName>Utilities</fullName>
         <default>false</default>
-        <label>Versorgungseinrichtungen</label>
+        <label>Utilities</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
     </standardValue>
 </StandardValueSet>

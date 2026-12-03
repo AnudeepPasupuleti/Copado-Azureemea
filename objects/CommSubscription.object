@@ -131,18 +131,18 @@
     <externalSharingModel>Private</externalSharingModel>
     <fields>
         <fullName>CommunicationSubscriptionCode</fullName>
-        <inlineHelpText>Der dem Kommunikationsabonnement zugeordnete Code.</inlineHelpText>
+        <inlineHelpText>The code associated with the communication subscription.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>DataUsePurposeId</fullName>
-        <inlineHelpText>Der Datensatz für den Zweck der Datenverwendung, der dem Kommunikationsabonnement zugeordnet ist.</inlineHelpText>
+        <inlineHelpText>The data use purpose record associated with the communication subscription.</inlineHelpText>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
     <fields>
         <fullName>IsDefault</fullName>
-        <inlineHelpText>Legen Sie dieses Kommunikationsabonnement als Standard fest.</inlineHelpText>
+        <inlineHelpText>Set this communication subscription as the default.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -154,11 +154,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_CommSubscriptions</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Communication Subscriptions</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DataUsePurpose</customTabListAdditionalFields>
         <searchResultsAdditionalFields>DataUsePurpose</searchResultsAdditionalFields>

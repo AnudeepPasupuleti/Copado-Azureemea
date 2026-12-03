@@ -4,26 +4,26 @@
     <standardValue>
         <fullName>Call</fullName>
         <default>false</default>
-        <label>Anruf</label>
+        <label>Call</label>
     </standardValue>
     <standardValue>
         <fullName>Email</fullName>
         <default>false</default>
-        <label>E-Mail</label>
+        <label>Email</label>
     </standardValue>
     <standardValue>
         <fullName>Meeting</fullName>
         <default>false</default>
-        <label>Konferenz</label>
+        <label>Meeting</label>
     </standardValue>
     <standardValue>
         <fullName>Send Letter/Quote</fullName>
         <default>false</default>
-        <label>Brief/Angebot senden</label>
+        <label>Send Letter/Quote</label>
     </standardValue>
     <standardValue>
         <fullName>Other</fullName>
         <default>false</default>
-        <label>Andere</label>
+        <label>Other</label>
     </standardValue>
 </StandardValueSet>
