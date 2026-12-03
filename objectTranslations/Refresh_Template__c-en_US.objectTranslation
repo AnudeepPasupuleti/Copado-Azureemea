@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Refresh Template</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Refresh Templates</value>
+    </caseValues>
+    <fields>
+        <label><!-- Custom Setting Names --></label>
+        <name>Custom_Setting_Names__c</name>
+    </fields>
+    <fields>
+        <label><!-- Custom Setting Names with Record Count --></label>
+        <name>Custom_Setting_Names_with_Record_Count__c</name>
+    </fields>
+    <fields>
+        <label><!-- Find And Replace Template --></label>
+        <name>Find_And_Replace_Template__c</name>
+    </fields>
+    <fields>
+        <label><!-- Is Find And Replace Rules Selected --></label>
+        <name>Is_Find_And_Replace_Rules_Selected__c</name>
+    </fields>
+    <fields>
+        <label><!-- Is Metadata Selected --></label>
+        <name>Is_Metadata_Selected__c</name>
+    </fields>
+    <fields>
+        <label><!-- Is Scheduled Jobs Selected --></label>
+        <name>Is_Scheduled_Jobs_Selected__c</name>
+    </fields>
+    <fields>
+        <label><!-- Is User Data Selected --></label>
+        <name>Is_User_Data_Selected__c</name>
+    </fields>
+    <fields>
+        <label><!-- Last Refresh Request By --></label>
+        <name>Last_Refreshed_By__c</name>
+        <relationshipLabel><!-- Refresh Templates --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Last Refresh Request Date --></label>
+        <name>Last_Refreshed_Date__c</name>
+    </fields>
+    <fields>
+        <label><!-- Last Run Status --></label>
+        <name>Last_Run_Status__c</name>
+    </fields>
+    <fields>
+        <label><!-- Last Validated Org --></label>
+        <name>Last_Validated_Org__c</name>
+        <relationshipLabel><!-- Refresh Templates (Last Validated Org) --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Package xml Val --></label>
+        <name>Package_xml_Val__c</name>
+    </fields>
+    <fields>
+        <label><!-- Parent Org --></label>
+        <name>Parent_Org__c</name>
+        <relationshipLabel><!-- Refresh Templates --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Source Org --></label>
+        <name>Source_Org__c</name>
+        <relationshipLabel><!-- Refresh Templates (Source Org) --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Source Refresh Org --></label>
+        <name>Source_Refresh_Org__c</name>
+    </fields>
+    <fields>
+        <label><!-- Target Org --></label>
+        <name>Target_Org__c</name>
+        <relationshipLabel><!-- Refresh Templates (Target Org) --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Target Refresh Org --></label>
+        <name>Target_Refresh_Org__c</name>
+    </fields>
+    <recordTypes>
+        <label><!-- Create/Clone Sandbox --></label>
+        <name>Create_Clone_Sandbox</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Refresh Template --></label>
+        <name>Refresh_Template</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Create_Template --></label>
+        <name>Create_Template</name>
+    </webLinks>
+</CustomObjectTranslation>

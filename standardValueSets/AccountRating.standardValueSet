@@ -4,16 +4,16 @@
     <standardValue>
         <fullName>Hot</fullName>
         <default>false</default>
-        <label>Aktuell</label>
+        <label>Hot</label>
     </standardValue>
     <standardValue>
         <fullName>Warm</fullName>
         <default>false</default>
-        <label>Etwas zurückliegend</label>
+        <label>Warm</label>
     </standardValue>
     <standardValue>
         <fullName>Cold</fullName>
         <default>false</default>
-        <label>Lange zurückliegend</label>
+        <label>Cold</label>
     </standardValue>
 </StandardValueSet>

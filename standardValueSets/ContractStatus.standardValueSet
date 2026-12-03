@@ -5,19 +5,19 @@
     <standardValue>
         <fullName>In Approval Process</fullName>
         <default>false</default>
-        <label>Genehmigungsverfahren läuft</label>
+        <label>In Approval Process</label>
         <groupingString>InApproval</groupingString>
     </standardValue>
     <standardValue>
         <fullName>Activated</fullName>
         <default>false</default>
-        <label>Aktiviert</label>
+        <label>Activated</label>
         <groupingString>Activated</groupingString>
     </standardValue>
     <standardValue>
         <fullName>Draft</fullName>
         <default>false</default>
-        <label>Entwurf</label>
+        <label>Draft</label>
         <groupingString>Draft</groupingString>
     </standardValue>
 </StandardValueSet>

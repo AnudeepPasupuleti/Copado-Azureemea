@@ -256,6 +256,11 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>ServiceTerritoryId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>SlaExitDate</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -296,16 +301,11 @@
         <fullName>TotalPrice</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_WorkOrders</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Work Orders</label>
-    </listViews>
-    <listViews>
-        <fullName>My_WorkOrders</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Work Orders</label>
-    </listViews>
+    <fields>
+        <fullName>WorkTypeId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
     <searchLayouts>
         <customTabListAdditionalFields>Subject</customTabListAdditionalFields>
         <customTabListAdditionalFields>Account</customTabListAdditionalFields>
