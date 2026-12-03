@@ -131,7 +131,7 @@
     <externalSharingModel>ControlledByParent</externalSharingModel>
     <fields>
         <fullName>ConsumptionScheduleId</fullName>
-        <inlineHelpText>Dieser Wert ist Teil dieses Plans.</inlineHelpText>
+        <inlineHelpText>This rate is a part of this schedule.</inlineHelpText>
         <trackHistory>false</trackHistory>
         <type>MasterDetail</type>
     </fields>
@@ -141,7 +141,7 @@
     </fields>
     <fields>
         <fullName>LowerBound</fullName>
-        <inlineHelpText>Die niedrigste Nutzungsmenge für diesen Verbrauchswert.</inlineHelpText>
+        <inlineHelpText>The lowest quantity of usage for this consumption rate.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -150,22 +150,22 @@
     </fields>
     <fields>
         <fullName>Price</fullName>
-        <inlineHelpText>Der Preis für die Nutzung, die in den Bereich dieses Verbrauchswerts fällt.</inlineHelpText>
+        <inlineHelpText>The price for usage that falls within this consumption rate&apos;s bounds.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>PricingMethod</fullName>
-        <inlineHelpText>Wählen Sie aus, ob die Nutzung nach Einheit oder Menge oder als Pauschalpreis berechnet werden soll.</inlineHelpText>
+        <inlineHelpText>Choose whether the usage is priced per unit or quantity or as a flat fee</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>ProcessingOrder</fullName>
-        <inlineHelpText>Die Reihenfolge für die Verarbeitung der Nutzungswerte über mehrere Werte hinweg. Verbrauchswerte werden in aufsteigender Reihenfolge ausgewertet.</inlineHelpText>
+        <inlineHelpText>The order for processing the usage rate across multiple rates. Consumption Rates are evaluated beginning with the lowest processing order.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>UpperBound</fullName>
-        <inlineHelpText>Die höchste Nutzungsmenge für diesen Verbrauchswert.</inlineHelpText>
+        <inlineHelpText>The highest quantity of usage for this consumption rate.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <sharingModel>ControlledByParent</sharingModel>

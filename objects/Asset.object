@@ -135,6 +135,22 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>CurrentAmount</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>CurrentLifecycleEndDate</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>CurrentMrr</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>CurrentQuantity</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Description</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -145,8 +161,11 @@
     </fields>
     <fields>
         <fullName>ExternalIdentifier</fullName>
-        <inlineHelpText>ID des übereinstimmenden Datensatzes in einem externen System.</inlineHelpText>
+        <inlineHelpText>ID of matching record in an external system.</inlineHelpText>
         <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>HasLifecycleManagement</fullName>
     </fields>
     <fields>
         <fullName>InstallDate</fullName>
@@ -161,18 +180,31 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>LifecycleEndDate</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>LifecycleStartDate</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>LocationId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
     <fields>
         <fullName>ManufactureDate</fullName>
-        <inlineHelpText>Herstellungsdatum des Vermögenswerts.</inlineHelpText>
+        <inlineHelpText>Date when the asset was manufactured.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>OwnerId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>ParentId</fullName>
@@ -222,7 +254,7 @@
     </fields>
     <fields>
         <fullName>StatusReason</fullName>
-        <inlineHelpText>Erklärung des Gerätestatus.</inlineHelpText>
+        <inlineHelpText>Explanation of the device status.</inlineHelpText>
         <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
@@ -230,12 +262,16 @@
         <fullName>StockKeepingUnit</fullName>
     </fields>
     <fields>
+        <fullName>TotalLifecycleAmount</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>UsageEndDate</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>Uuid</fullName>
-        <inlineHelpText>Eindeutige Zeichenfolge zur Identifikation des Vermögenswerts.</inlineHelpText>
+        <inlineHelpText>Unique string identifying the asset.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <listViews>
