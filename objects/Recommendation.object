@@ -140,7 +140,7 @@
     </fields>
     <fields>
         <fullName>ImageId</fullName>
-        <inlineHelpText>Verwenden Sie ein Bild mit 1000 x 380 Pixeln und 72 DPI bzw. ein Bild mit einem ähnlichen Verhältnis.</inlineHelpText>
+        <inlineHelpText>For best results, use a 1000 px x 380 px image at 72 dpi or one with a similar ratio.</inlineHelpText>
         <type>Lookup</type>
     </fields>
     <fields>
@@ -152,11 +152,6 @@
     <fields>
         <fullName>RejectionLabel</fullName>
     </fields>
-    <listViews>
-        <fullName>All_Recommendations</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Recommendations</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>
         <lookupDialogsAdditionalFields>Description</lookupDialogsAdditionalFields>
