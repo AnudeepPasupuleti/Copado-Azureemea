@@ -1,0 +1,864 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>Accept</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Accept</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Accept</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>CancelEdit</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>CancelEdit</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>CancelEdit</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Clone</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Clone</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Clone</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Delete</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Delete</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Delete</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Edit</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Edit</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Edit</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>List</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>List</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>List</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>New</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>New</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>New</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>SaveEdit</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>SaveEdit</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>SaveEdit</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        <content>Logs_Record_Page</content>
+        <formFactor>Small</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        <content>Logs_Record_Page</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <allowInChatterGroups>true</allowInChatterGroups>
+    <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <deprecated>false</deprecated>
+    <enableActivities>true</enableActivities>
+    <enableBulkApi>true</enableBulkApi>
+    <enableFeeds>false</enableFeeds>
+    <enableHistory>true</enableHistory>
+    <enableLicensing>false</enableLicensing>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <externalSharingModel>Private</externalSharingModel>
+    <fields>
+        <fullName>Completed_On__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Completed On</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Details__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Error Details</label>
+        <length>131072</length>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>LongTextArea</type>
+        <visibleLines>3</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Error_Code__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>Error Code</label>
+        <length>10</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Execution_Time__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>Execution Time (ms)</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>JobStatus__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>JobStatus</label>
+        <length>250</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Last_ApexScript_Date__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Last ApexScript Date</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Last_Deployment_Async_Id__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>Last Deployment Async Id</label>
+        <length>20</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Last_Deployment_Date__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Last Deployment Date</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Last_Refresh_Request_By__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <label>Last Refresh Request By</label>
+        <referenceTo>User</referenceTo>
+        <relationshipName>Logs1</relationshipName>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Last_Refreshed_Apex_Class_Name__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>Last Refreshed Apex Class Name</label>
+        <length>50</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Last_Refreshed_Date__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Last Refresh Request Date</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Last_Refreshed_Public_Group_Id__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>Last Refreshed Public Group Id</label>
+        <length>20</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Last_Search_And_Replace_Date__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Last Search And Replace Date</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Last_Suffix_Date__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Last Suffix Date</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Last_Validate_Async_Id__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>Last Validate Async Id</label>
+        <length>20</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Last_Validated_Date__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Last Validated Date</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Log_Source__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>Log Source</label>
+        <length>250</length>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Log_Type_Formula__c</fullName>
+        <deprecated>false</deprecated>
+        <formula>OR(ISPICKVAL(Log_Type__c, &quot;Data Transformation&quot;),
+   ISPICKVAL(Log_Type__c, &quot;User Restoration - Post Refresh&quot;),
+   ISPICKVAL(Log_Type__c, &quot;Custom Settings Restoration - Post Refresh&quot;),
+   ISPICKVAL(Log_Type__c, &quot;Search &amp; Replace - Metadata Transformation&quot;),
+   ISPICKVAL(Log_Type__c, &quot;Apex Script - Metadata Transformation&quot;),
+   ISPICKVAL(Log_Type__c, &quot;User Activation - Post Refresh&quot;),
+   ISPICKVAL(Log_Type__c, &quot;User Deactivation - Post Refresh&quot;),
+   ISPICKVAL(Log_Type__c, &quot;User Email Validation - Post Refresh&quot;),
+   ISPICKVAL(Log_Type__c, &quot;Reset User Password - Post Refresh&quot;),
+   ISPICKVAL(Log_Type__c, &quot;Suffix - Metadata Transformation&quot;)
+  )</formula>
+        <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+        <label>Log Type Formula</label>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>Log_Type__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Log Type</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Custom Settings - Backup Regeneration</fullName>
+                    <default>false</default>
+                    <label>Custom Settings - Backup Regeneration</label>
+                </value>
+                <value>
+                    <fullName>Custom Settings Restoration - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>Custom Settings Restoration - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>Custom Settings Retrieve - Template Creation</fullName>
+                    <default>false</default>
+                    <label>Custom Settings Retrieve - Template Creation</label>
+                </value>
+                <value>
+                    <fullName>Data Transformation</fullName>
+                    <default>false</default>
+                    <label>Data Transformation</label>
+                </value>
+                <value>
+                    <fullName>Delete Scheduled Jobs - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>Delete Scheduled Jobs - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>Deploy - Metadata Restoration</fullName>
+                    <default>false</default>
+                    <label>Deploy - Metadata Restoration</label>
+                </value>
+                <value>
+                    <fullName>Metadata - Backup Regeneration</fullName>
+                    <default>false</default>
+                    <label>Metadata - Backup Regeneration</label>
+                </value>
+                <value>
+                    <fullName>Metadata Retrieve - Template Creation</fullName>
+                    <default>false</default>
+                    <label>Metadata Retrieve - Template Creation</label>
+                </value>
+                <value>
+                    <fullName>Search &amp; Replace - Metadata Transformation</fullName>
+                    <default>false</default>
+                    <label>Search &amp; Replace - Metadata Transformation</label>
+                </value>
+                <value>
+                    <fullName>Re-Authenticate</fullName>
+                    <default>false</default>
+                    <label>Re-Authenticate</label>
+                </value>
+                <value>
+                    <fullName>Sandbox Refresh</fullName>
+                    <default>false</default>
+                    <label>Sandbox Refresh</label>
+                </value>
+                <value>
+                    <fullName>Scheduled Jobs - Backup Regeneration</fullName>
+                    <default>false</default>
+                    <label>Scheduled Jobs - Backup Regeneration</label>
+                </value>
+                <value>
+                    <fullName>Scheduled Jobs Restoration - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>Scheduled Jobs Restoration - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>Scheduled Jobs Retrieve - Template Creation</fullName>
+                    <default>false</default>
+                    <label>Scheduled Jobs Retrieve - Template Creation</label>
+                </value>
+                <value>
+                    <fullName>User Restoration - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>User Restoration - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>User Retrieve - Template Creation</fullName>
+                    <default>false</default>
+                    <label>User Retrieve - Template Creation</label>
+                </value>
+                <value>
+                    <fullName>Users - Backup Regeneration</fullName>
+                    <default>false</default>
+                    <label>Users - Backup Regeneration</label>
+                </value>
+                <value>
+                    <fullName>Validate Template</fullName>
+                    <default>false</default>
+                    <label>Validate Template</label>
+                </value>
+                <value>
+                    <fullName>Apex Script - Metadata Transformation</fullName>
+                    <default>false</default>
+                    <label>Apex Script - Metadata Transformation</label>
+                </value>
+                <value>
+                    <fullName>Apex Script Template Creation</fullName>
+                    <default>false</default>
+                    <label>Apex Script Template Creation</label>
+                </value>
+                <value>
+                    <fullName>User Activation - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>User Activation - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>User Deactivation - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>User Deactivation - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>User Email Validation - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>User Email Validation - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>Reset User Password - Post Refresh</fullName>
+                    <default>false</default>
+                    <label>Reset User Password - Post Refresh</label>
+                </value>
+                <value>
+                    <fullName>Suffix - Metadata Transformation</fullName>
+                    <default>false</default>
+                    <label>Suffix - Metadata Transformation</label>
+                </value>
+                <value>
+                    <fullName>Metadata Retrieve - Update Template</fullName>
+                    <default>false</default>
+                    <label>Metadata Retrieve - Update Template</label>
+                </value>
+                <value>
+                    <fullName>User Retrieve - Update Template</fullName>
+                    <default>false</default>
+                    <label>User Retrieve - Update Template</label>
+                </value>
+                <value>
+                    <fullName>Custom Settings Retrieve - Update Template</fullName>
+                    <default>false</default>
+                    <label>Custom Settings Retrieve - Update Template</label>
+                </value>
+                <value>
+                    <fullName>Scheduled Jobs Retrieve - Update Template</fullName>
+                    <default>false</default>
+                    <label>Scheduled Jobs Retrieve - Update Template</label>
+                </value>
+                <value>
+                    <fullName>Apex Script - Update Template</fullName>
+                    <default>false</default>
+                    <label>Apex Script - Update Template</label>
+                </value>
+                <value>
+                    <fullName>Debug</fullName>
+                    <default>false</default>
+                    <isActive>false</isActive>
+                    <label>Debug</label>
+                </value>
+                <value>
+                    <fullName>Error</fullName>
+                    <default>false</default>
+                    <isActive>false</isActive>
+                    <label>Error</label>
+                </value>
+                <value>
+                    <fullName>Info</fullName>
+                    <default>false</default>
+                    <isActive>false</isActive>
+                    <label>Info</label>
+                </value>
+                <value>
+                    <fullName>Warning</fullName>
+                    <default>false</default>
+                    <isActive>false</isActive>
+                    <label>Warning</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Next_Refresh_Available__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Next Refresh Available</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Parent_Template__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <description>This field links the logs record to its parent Refresh Template record.</description>
+        <label>Parent Template</label>
+        <referenceTo>Refresh_Template__c</referenceTo>
+        <relationshipLabel>Logs</relationshipLabel>
+        <relationshipName>Logs</relationshipName>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Related_User__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <label>Related User</label>
+        <referenceTo>User</referenceTo>
+        <relationshipName>Logs</relationshipName>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Severity__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Severity</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Critical</fullName>
+                    <default>false</default>
+                    <label>Critical</label>
+                </value>
+                <value>
+                    <fullName>High</fullName>
+                    <default>false</default>
+                    <label>High</label>
+                </value>
+                <value>
+                    <fullName>Medium</fullName>
+                    <default>false</default>
+                    <label>Medium</label>
+                </value>
+                <value>
+                    <fullName>Low</fullName>
+                    <default>false</default>
+                    <label>Low</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Source_Org_For_Deployment__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <label>Source Org For Deployment</label>
+        <referenceTo>Org__c</referenceTo>
+        <relationshipLabel>Logs (Source Org For Deployment)</relationshipLabel>
+        <relationshipName>Logs2</relationshipName>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Source_Org_For_Refresh__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <label>Source Org For Refresh</label>
+        <referenceTo>Org__c</referenceTo>
+        <relationshipLabel>Logs</relationshipLabel>
+        <relationshipName>Logs</relationshipName>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Source_Org_For_Validation__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <label>Source Org For Validation</label>
+        <referenceTo>Org__c</referenceTo>
+        <relationshipLabel>Logs (Source Org For Validation)</relationshipLabel>
+        <relationshipName>Logs1</relationshipName>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Status</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Activating</fullName>
+                    <default>false</default>
+                    <label>Activating</label>
+                </value>
+                <value>
+                    <fullName>Activation Confirmed</fullName>
+                    <default>false</default>
+                    <label>Activation Confirmed</label>
+                </value>
+                <value>
+                    <fullName>Activation Processing</fullName>
+                    <default>false</default>
+                    <label>Activation Processing</label>
+                </value>
+                <value>
+                    <fullName>Completed</fullName>
+                    <default>false</default>
+                    <label>Completed</label>
+                </value>
+                <value>
+                    <fullName>Deactivation Confirmed</fullName>
+                    <default>false</default>
+                    <label>Deactivation Confirmed</label>
+                </value>
+                <value>
+                    <fullName>Deactivation Finished</fullName>
+                    <default>false</default>
+                    <label>Deactivation Finished</label>
+                </value>
+                <value>
+                    <fullName>Deleted</fullName>
+                    <default>false</default>
+                    <label>Deleted</label>
+                </value>
+                <value>
+                    <fullName>Deleting</fullName>
+                    <default>false</default>
+                    <label>Deleting</label>
+                </value>
+                <value>
+                    <fullName>Discarding</fullName>
+                    <default>false</default>
+                    <label>Discarding</label>
+                </value>
+                <value>
+                    <fullName>Failed</fullName>
+                    <default>false</default>
+                    <label>Failed</label>
+                </value>
+                <value>
+                    <fullName>Forbidden</fullName>
+                    <default>false</default>
+                    <label>Forbidden</label>
+                </value>
+                <value>
+                    <fullName>InProgress</fullName>
+                    <default>false</default>
+                    <label>InProgress</label>
+                </value>
+                <value>
+                    <fullName>Locked</fullName>
+                    <default>false</default>
+                    <label>Locked</label>
+                </value>
+                <value>
+                    <fullName>Locking</fullName>
+                    <default>false</default>
+                    <label>Locking</label>
+                </value>
+                <value>
+                    <fullName>Pending</fullName>
+                    <default>false</default>
+                    <label>Pending</label>
+                </value>
+                <value>
+                    <fullName>Pending Activation</fullName>
+                    <default>false</default>
+                    <label>Pending Activation</label>
+                </value>
+                <value>
+                    <fullName>Pending Remote Creation</fullName>
+                    <default>false</default>
+                    <label>Pending Remote Creation</label>
+                </value>
+                <value>
+                    <fullName>Processing</fullName>
+                    <default>false</default>
+                    <label>Processing</label>
+                </value>
+                <value>
+                    <fullName>Remote Sandbox Created</fullName>
+                    <default>false</default>
+                    <label>Remote Sandbox Created</label>
+                </value>
+                <value>
+                    <fullName>Sampling</fullName>
+                    <default>false</default>
+                    <label>Sampling</label>
+                </value>
+                <value>
+                    <fullName>Stopped</fullName>
+                    <default>false</default>
+                    <label>Stopped</label>
+                </value>
+                <value>
+                    <fullName>Success</fullName>
+                    <default>false</default>
+                    <label>Success</label>
+                </value>
+                <value>
+                    <fullName>Suspended</fullName>
+                    <default>false</default>
+                    <label>Suspended</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Timestamp__c</fullName>
+        <deprecated>false</deprecated>
+        <label>Timestamp</label>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>DateTime</type>
+    </fields>
+    <fields>
+        <fullName>Total_Execution_Time__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <formula>IF(
+    AND(
+        OR(
+            ISPICKVAL(Log_Type__c, &quot;Custom Settings Restoration - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Data Transformation&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Delete Scheduled Jobs - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Deploy - Metadata Restoration&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Search &amp; Replace - Metadata Transformation&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Sandbox Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Scheduled Jobs Restoration - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;User Restoration - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Apex Script - Metadata Transformation&quot;),
+            ISPICKVAL(Log_Type__c, &quot;User Activation - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;User Deactivation - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;User Email Validation - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Reset User Password - Post Refresh&quot;),
+            ISPICKVAL(Log_Type__c, &quot;Suffix - Metadata Transformation&quot;)
+        ),
+        OR(
+            ISPICKVAL(Status__c, &quot;Completed&quot;),
+            ISPICKVAL(Status__c, &quot;Success&quot;),
+            ISPICKVAL(Status__c, &quot;Failed&quot;)
+        )
+    ),
+    ( Completed_On__c -  Last_Refreshed_Date__c )*1440, 
+    NULL
+)</formula>
+        <label>Execution Time (Min)</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackHistory>false</trackHistory>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    <label>Logs</label>
+    <listViews>
+        <fullName>All</fullName>
+        <columns>NAME</columns>
+        <columns>Parent_Template__c</columns>
+        <columns>Log_Type__c</columns>
+        <columns>Log_Source__c</columns>
+        <columns>Status__c</columns>
+        <columns>CREATED_DATE</columns>
+        <filterScope>Everything</filterScope>
+        <label>All</label>
+    </listViews>
+    <nameField>
+        <displayFormat>LN-{00000}</displayFormat>
+        <label>Log Name</label>
+        <trackHistory>false</trackHistory>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Logs</pluralLabel>
+    <searchLayouts/>
+    <sharingModel>ReadWrite</sharingModel>
+    <visibility>Public</visibility>
+</CustomObject>

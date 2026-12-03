@@ -130,8 +130,16 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
     <fields>
+        <fullName>ChannelTypeCode</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>ContactPointType</fullName>
-        <inlineHelpText>Der Kontaktpunkttyp-Datensatz, der dem Engagementkanaltyp zugeordnet ist.</inlineHelpText>
+        <inlineHelpText>The contact point type record associated with the engagement channel type.</inlineHelpText>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>IsActive</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -143,14 +151,18 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_EngagementChannelTypes</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Engagement Channel Types</label>
-    </listViews>
+    <fields>
+        <fullName>UsageType</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Picklist</type>
+    </fields>
     <searchLayouts>
         <customTabListAdditionalFields>ContactPointType</customTabListAdditionalFields>
+        <customTabListAdditionalFields>IsActive</customTabListAdditionalFields>
+        <customTabListAdditionalFields>UsageType</customTabListAdditionalFields>
         <searchResultsAdditionalFields>ContactPointType</searchResultsAdditionalFields>
+        <searchResultsAdditionalFields>IsActive</searchResultsAdditionalFields>
+        <searchResultsAdditionalFields>UsageType</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>Private</sharingModel>
 </CustomObject>
